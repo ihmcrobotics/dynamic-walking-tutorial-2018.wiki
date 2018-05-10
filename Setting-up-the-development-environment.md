@@ -20,4 +20,4 @@ In the third steps of this process, make sure the repo is cloned at the desired 
 Your Git Repositories view should look like this:
 
 ![GitRepositoriesViewSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-GitRepositoriesView1.png)
-
+Now it's time to go back to the Java perspective, in the top right corner click on the button: ![JavaPerspectiveButtonSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-JavaPerspectiveButton.png).
