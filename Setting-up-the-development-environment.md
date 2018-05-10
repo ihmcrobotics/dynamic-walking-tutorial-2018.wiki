@@ -17,3 +17,7 @@ In the third steps of this process, make sure the repo is cloned at the desired 
 
 ![OpenPerspectiveSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ClonePopup2.png)
 
+Your Git Repositories view should look like this:
+
+![OpenPerspectiveSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-GitRepositoriesView1.png)
+
