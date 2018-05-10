@@ -32,3 +32,6 @@ In the following steps, for the "Project root directory" select the Browse optio
 
 ![ImportPopupSnapshot2](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ImportPopup2.png)
 
+Click OK and then Finish. We use Gradle to manage our dependencies, meaning that it'll find and download the Jars required for the project and then set it up. At the bottom right corner of the IDE, you can see that in the background Gradle is setting up the project. Once the progression bar is gone, your "Package Explorer" view should now look like this:
+
+![PackageExplorerSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-PackageExplorer1.png)
