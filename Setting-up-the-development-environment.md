@@ -28,3 +28,7 @@ In the new window, select "existing Gradle Project":
 
 ![ImportPopupSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ImportPopup1.png)
 
+In the following steps, for the "Project root directory" select the Browse option and find the "mobile-simulation" folder inside dynamic-walking-2018:
+
+![ImportPopupSnapshot2](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ImportPopup2.png)
+
