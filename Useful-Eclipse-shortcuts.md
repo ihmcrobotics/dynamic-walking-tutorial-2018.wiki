@@ -1,0 +1,1 @@
+Show view (console, problems, git repos, etc.): **Alt+Shift+Q, Q**
