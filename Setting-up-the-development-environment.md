@@ -11,13 +11,13 @@ In the top right corner, click on the "Open Perspective" button:
 Select Git. The layout changes and includes new view such as "Git Repositories". Let's clone this repository. First, get the clone link and copy it: https://github.com/ihmcrobotics/dynamic-walking-2018.git
 In Eclipse, select "Clone a Git repository", a pop-up window should show up with the address to the repo already populated:
 
-![OpenPerspectiveSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ClonePopup1.png)
+![ClonePopupSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ClonePopup1.png)
 
 In the third steps of this process, make sure the repo is cloned at the desired location. The repo can be cloned inside the eclipse workspace directory.
 
-![OpenPerspectiveSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ClonePopup2.png)
+![ClonePopupSnapshot2](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ClonePopup2.png)
 
 Your Git Repositories view should look like this:
 
-![OpenPerspectiveSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-GitRepositoriesView1.png)
+![GitRepositoriesViewSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-GitRepositoriesView1.png)
 
