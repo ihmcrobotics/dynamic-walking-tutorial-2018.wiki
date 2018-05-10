@@ -21,3 +21,10 @@ Your Git Repositories view should look like this:
 
 ![GitRepositoriesViewSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-GitRepositoriesView1.png)
 Now it's time to go back to the Java perspective, in the top right corner click on the button: ![JavaPerspectiveButtonSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-JavaPerspectiveButton.png).
+
+Now let's import the first simulation to quickly get to know the Simulation Construction Set.
+Let's do: File > Import...
+In the new window, select "existing Gradle Project":
+
+![ImportPopupSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ImportPopup1.png)
+
