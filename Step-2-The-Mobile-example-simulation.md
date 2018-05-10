@@ -11,3 +11,5 @@ In the newly opened Java editor, right click anywhere on the code the "Run As > 
 Soon enough, SCS should appear:
 
 ![MobileSimulationSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/SCS-MobileSimulation1.png)
+
+Click on the Simulate button to see the mobile animate: ![SimulateButtonSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/SCS-SimulateButton.png)
