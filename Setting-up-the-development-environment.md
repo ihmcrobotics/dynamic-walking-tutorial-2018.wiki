@@ -14,3 +14,6 @@ In Eclipse, select "Clone a Git repository", a pop-up window should show up with
 ![OpenPerspectiveSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ClonePopup1.png)
 
 In the third steps of this process, make sure the repo is cloned at the desired location. The repo can be cloned inside the eclipse workspace directory.
+
+![OpenPerspectiveSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ClonePopup2.png)
+
