@@ -1,3 +1,12 @@
+## Operating Systems
+This setup was tested with
+* Ubuntu 16.04
+* Windows 10
+
+## Install Java
+If Java is already installed on your machine make sure it is at least Java 8 (we have not tested this tutorial with other versions of Java). If you need to install Java, download it here: [Java 8 Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+
+## Install Eclipse
 Everything will be done using Eclipse for both the IDE and the Git UI.
 Download Eclipse here: [Eclipse Download](https://eclipse.org/downloads/). When the eclipse installer window pops up, make sure to pick "Eclipse IDE for Java Developers".
 
