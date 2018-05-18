@@ -47,7 +47,7 @@ cd eclipse-installer
 ./eclipse-inst
 ```
 
-You can right click the icon in the launcher and select `Lock to Launcher` to be able to easily start Eclipse again. If you skip this step you can run Eclipse from a terminal using `./eclipse/java-oxygen/eclipse/eclipse` where you modify the path to the installation.
+After the installation is finished and you have started Eclipse for the first time from the launcher you can right click the icon in the launcher and select `Lock to Launcher` to be able to easily start Eclipse again. If you skip this step you can run Eclipse from a terminal using `./eclipse/java-oxygen/eclipse/eclipse` where you modify the path to the installation.
 
 ## Setting up Git
 In the top right corner, click on the "Open Perspective" button:
