@@ -4,9 +4,15 @@ This setup was tested with
 * Windows 10
 
 ## Install Java
-If Java is already installed on your machine make sure it is at least Java 8 (we have not tested this tutorial with other versions of Java). If you need to install Java, download it here: [Java 8 Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+If Java is already installed on your machine make sure it is at least Java 8. If you need to install Java, download it here: [Java 8 Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). (**Ubuntu users** please check the Ubuntu specific instructions for a package source alternative)
 
 ### Ubuntu 16.04
+You may decide to **skip everything else in the "Install Java" section** and run
+
+`sudo apt-get install openjdk-8-jdk openjfx`
+
+from your terminal to install OpenJDK on your system which will be fine for running everything in this tutorial. This option will require you to trust some additional certificates during the installation of Eclipse later. If you would rather install the Oracle JDK from the website above you need to follow these additional steps:
+
 After downloading the `tar.gz` file from the website go to a terminal and execute the following commands (the commands are valid if you downloaded version `jdk-8u171-linux-x64.tar.gz` otherwise adjust the commands to reflect the correct version of Java):
 
 ```
@@ -15,7 +21,6 @@ sudo mkdir java
 cd java/
 sudo mv ~/Downloads/jdk-8u171-linux-x64.tar.gz .
 sudo tar zxf jdk-8u171-linux-x64.tar.gz
-sudo rm jdk-8u171-linux-x64.tar.gz
 ```
 
 This will install Java to your system. To be able to use it you need to execute the following commands:
@@ -42,7 +47,6 @@ To run the installer after the download execute the following commands:
 ```
 cd ~/Downloads
 tar -xf eclipse-inst-linux64.tar.gz
-rm eclipse-inst-linux64.tar.gz
 cd eclipse-installer
 ./eclipse-inst
 ```
