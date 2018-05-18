@@ -1,0 +1,1 @@
+This is the step to go through with the `robot-arm-one` example. Still needs to be done.
