@@ -12,7 +12,7 @@ Then, for the "Project root directory" select the Browse option and find the "ro
 
 After the import process complete you should have one new project in your Package Explorer: `robot-arm-one` It contains the "meat" of the example. There are four Java files here:
 
-1. `RobotArmOne.java`, which declares the `RobotArmOne` class. This class represents the physical model of the robot in a format which our feedback control and simulation APIs will consume.
+1. `RobotArmOne.java`, which declares the `RobotArmOne` class. This class represents the physical model of the robot arm.
 2. `RobotArmOneController.java`, which declares the feedback controller for the robot arm. In this example we are doing Proportional-Derivative control on each joint separately. We demonstrate this by embedding a few sine wave generators in the controller to make the end effector follow a trajectory.
 3. `RobotArmOneSimulation.java`, which declares the simulation entrypoint. This sets up an SCS instance to simulate the `RobotArmOne` model with the `RobotArmOneController` set up for feedback control.
 4. `SevenDoFArmParameters.java`, which defines several physical parameters for the robot arm model, such as mass properties and information about the kinematics of the arm.
