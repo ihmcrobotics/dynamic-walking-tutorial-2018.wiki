@@ -4,7 +4,7 @@ Let's open the class `MobileSimulation.java`:
 
 ![PackageExplorerSnapshot2](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-PackageExplorer2.png)
 
-In the newly opened Java editor, right click anywhere on the code then in the context menu select `Run As` and `Java Application`:
+In the newly opened Java editor, right click anywhere on the code then in the context menu select "Run As" > "Java Application":
 
 ![RunAsSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-RunAs1.png)
 
