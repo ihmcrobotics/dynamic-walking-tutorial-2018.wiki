@@ -21,6 +21,8 @@ Spend a few moments going over these classes. We can run the simulation as is. S
 
 ![RunAs2](images/Eclipse-RunAs2.png)
 
-Similar to the Mobile example, SCS should launch and after a moment you should be presented with the simulation GUI. If you press the Simulate button ![SimulateButton](images/SCS-SimulateButton.png), you should see something similar to this:
+Similar to the Mobile example, SCS should launch and after a moment you should be presented with the simulation GUI. If you press the Simulate button  
+![SimulateButton](images/SCS-SimulateButton.png),  
+you should see something similar to this:
 
 ![7DoFArm1](images/SCS-7DoFArmOne.gif)
