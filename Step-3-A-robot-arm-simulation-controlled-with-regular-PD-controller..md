@@ -19,7 +19,7 @@ The Utilities project contains a single class, `SevenDoFArmParameters`. This cla
 The Robot Arm One project contains the "meat" of the example. There are three java files here:
 
 1. `RobotArmOne.java`, which declares the `RobotArmOne` class. This class represents the physical model of the robot in a format which our feedback control and simulation APIs will consume.
-2. `RobotArmOneController.java`, which declares the feedback controller for the robot arm. In this example we are doing Proportional-Derivative control on each joint separately. We demonstrate this by embedding a sine wave generators in the controller to make the end effector follow a trajectory.
+2. `RobotArmOneController.java`, which declares the feedback controller for the robot arm. In this example we are doing Proportional-Derivative control on each joint separately. We demonstrate this by embedding a few sine wave generators in the controller to make the end effector follow a trajectory.
 3. `RobotArmOneSimulation.java`, which declares the simulation entrypoint. This sets up an SCS instance to simulate the `RobotArmOne` model with the `RobotArmOneController` set up for feedback control.
 
 We can run the simulation as is. Similarly to how we ran the Mobile simulation, open the `RobotArmOneSimulation.java` and right-click in the code editor, then go down to Run As > Java Application:
