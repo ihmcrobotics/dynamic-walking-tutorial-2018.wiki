@@ -26,3 +26,7 @@ Similar to the Mobile example, SCS should launch and after a moment you should b
 you should see something similar to this:
 
 ![7DoFArm1](images/SCS-7DoFArmOne.gif)
+
+You may now play with some of the parameters. For example lets examine how to change the controller gain for the shoulder yaw joint. Click `New Graph` to create a graph in which we can plot the desired and actual should yaw joint angle. Now, look for the variables `desiredPositionShoulderYaw` and `q_shoulderYaw` and drag them to the new plot. They both should describe a sine wave with the joint angle following the desired value closely. Now, look for the variable `kpShoulderYaw` and reduce it by a factor of `10`. You should see the tracking get worse as you decrease the gain. You can also change the value of `kdShoulderYaw`
+
+![PDTracking](images/SCS-7DoFArmOne_Tracking.png)
