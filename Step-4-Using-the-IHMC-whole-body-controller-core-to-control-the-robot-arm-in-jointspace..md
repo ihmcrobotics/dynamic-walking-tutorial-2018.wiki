@@ -6,7 +6,7 @@ First, we will want to follow the same steps as before to import the `robot-arm-
 
 Once the import completes, you should have a Robot Arm Two project. If you launch the `RobotArmTwoSimulation.java` class the same way we have in the past (Right Click -> Run As -> Java Application), you should get an SCS simulation. If you press the Simulate button ![SimulateButton](images/SCS-SimulateButton.png) you should see something more or less the same as what we saw in the previous simulation:
 
-![7DoFArmOne](images/SCS-7DoFArmOne.gif)
+![7DoFArmOne](images/SCS-7DoFArmTwo.gif)
 
 You can see, however, that the list of files we're using are slightly different.
 
