@@ -6,11 +6,48 @@ This setup was tested with
 ## Install Java
 If Java is already installed on your machine make sure it is at least Java 8 (we have not tested this tutorial with other versions of Java). If you need to install Java, download it here: [Java 8 Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 
+### Ubuntu 16.04
+After downloading the `tar.gz` file from the website go to a terminal and execute the following commands (the commands are valid if you downloaded version `jdk-8u171-linux-x64.tar.gz` otherwise adjust the commands to reflect the correct version of Java):
+
+```
+cd /usr/
+sudo mkdir java
+cd java/
+sudo mv ~/Downloads/jdk-8u171-linux-x64.tar.gz .
+sudo tar zxf jdk-8u171-linux-x64.tar.gz
+sudo rm jdk-8u171-linux-x64.tar.gz
+```
+
+This will install Java to your system. To be able to use it you need to execute the following commands:
+
+```
+sudo update-alternatives --install "/usr/bin/java" "java" "/usr/java/jdk1.8.0_171/bin/java" 1
+sudo update-alternatives --install "/usr/bin/javac" "javac" "/usr/java/jdk1.8.0_171/bin/javac" 1
+sudo update-alternatives --install "/usr/bin/javaws" "javaws" "/usr/java/jdk1.8.0_171/bin/javaws" 1
+sudo update-alternatives --set java /usr/java/jdk1.8.0_171/bin/java
+sudo update-alternatives --set javac /usr/java/jdk1.8.0_171/bin/javac
+sudo update-alternatives --set javaws /usr/java/jdk1.8.0_171/bin/javaws
+```
+You can test if the setup was successful by running `javac -version` and `java -version` and making sure the commands exist and display the correct version of Java.
+
 ## Install Eclipse
 Everything will be done using Eclipse for both the IDE and the Git UI.
 Download Eclipse here: [Eclipse Download](https://eclipse.org/downloads/). When the eclipse installer window pops up, make sure to pick "Eclipse IDE for Java Developers".
 
-Close the "Welcome" tab. Feel free to close the "Task List" and the "Outline" views to clear some space.
+When launching Eclipse you will need to select a location for your workspace. Close the "Welcome" tab. Feel free to close the "Task List" and the "Outline" views to clear some space.
+
+### Ubuntu 16.04
+To run the installer after the download execute the following commands:
+
+```
+cd ~/Downloads
+tar -xf eclipse-inst-linux64.tar.gz
+rm eclipse-inst-linux64.tar.gz
+cd eclipse-installer
+./eclipse-inst
+```
+
+You can right click the icon in the launcher and select `Lock to Launcher` to be able to easily start Eclipse again. If you skip this step you can run Eclipse from a terminal using `./eclipse/java-oxygen/eclipse/eclipse` where you modify the path to the installation.
 
 ## Setting up Git
 In the top right corner, click on the "Open Perspective" button:
@@ -18,11 +55,11 @@ In the top right corner, click on the "Open Perspective" button:
 ![OpenPerspectiveSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-OpenPerspective.png)
 
 Select Git. The layout changes and includes new view such as "Git Repositories". Let's clone this repository. First, get the clone link and copy it: https://github.com/ihmcrobotics/dynamic-walking-2018.git
-In Eclipse, select "Clone a Git repository", a pop-up window should show up with the address to the repo already populated:
+In Eclipse, select "Clone a Git repository", a pop-up window should show up with the address to the repo already populated. Note, that you can leave the `Authentication` block blank since the repository is public.
 
 ![ClonePopupSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ClonePopup1.png)
 
-In the third steps of this process, make sure the repo is cloned at the desired location. The repo can be cloned inside the eclipse workspace directory.
+In the third steps of this process, make sure the repo is cloned at the desired location. The repo can be cloned inside the eclipse workspace directory. This is the directory you selected when starting up eclipse (e.g. `/home/georg/eclipse-workspace` on Ubuntu or `C:\EclipseWorkspaces` on Windows).
 
 ![ClonePopupSnapshot2](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ClonePopup2.png)
 
@@ -43,6 +80,6 @@ In the following steps, for the "Project root directory" select the Browse optio
 
 ![ImportPopupSnapshot2](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ImportPopup2.png)
 
-Click OK and then Finish. We use Gradle to manage our dependencies, meaning that it'll find and download the Jars required for the project and then set it up. At the bottom right corner of the IDE, you can see that in the background Gradle is setting up the project. Once the progression bar is gone, your "Package Explorer" view should now look like this:
+Click OK and then Finish. We use Gradle to manage our dependencies, meaning that it'll find and download the Jars (compiled Java libraries) required for the project and then set it up. This might take several minutes. At the bottom right corner of the IDE, you can see that in the background Gradle is setting up the project. Once the progression bar is gone, your "Package Explorer" view should now look like this:
 
 ![PackageExplorerSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-PackageExplorer1.png)
