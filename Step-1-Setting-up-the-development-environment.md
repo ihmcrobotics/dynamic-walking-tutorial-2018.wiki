@@ -2,6 +2,7 @@
 This setup was tested with
 * Ubuntu 16.04
 * Windows 10
+
 There are some additional instruction or shortcut sections for Ubuntu users on this page that are not needed for Windows users.
 
 ## Install Java
