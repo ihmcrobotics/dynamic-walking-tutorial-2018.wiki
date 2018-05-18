@@ -13,7 +13,7 @@ You may decide to **skip everything else in the "Install Java" section** and run
 
 `sudo apt-get install openjdk-8-jdk openjfx`
 
-from your terminal to install OpenJDK and JavaFX on your system which will be fine for running everything in this tutorial. This option will require you to trust some additional certificates during the installation of Eclipse later. If you would rather install the Oracle JDK from the website above do not execute the shortcut-command above and follow these steps:
+from your terminal to install OpenJDK and JavaFX on your system which will be fine for running everything in this tutorial. This option will require you to trust some additional certificates during the installation of Eclipse later. If you would rather install the Oracle JDK from the website above do not execute the `apt-get` shortcut-command and follow these steps:
 
 After downloading the `tar.gz` file from the website go to a terminal and execute the following commands (the commands are valid if you downloaded version `jdk-8u171-linux-x64.tar.gz` otherwise adjust the commands to reflect the correct version of Java):
 
