@@ -10,19 +10,14 @@ Then, for the "Project root directory" select the Browse option and find the "ro
 
 ![ImportPopupSnapshot3](images/Eclipse-ImportPopup3.png)
 
-After the import process complete you should have two new projects in your Package Explorer: `robot-arm-one` and `utilities`:
-
-![PackageExplorer3](images/Eclipse-PackageExplorer3.png)
-
-The Utilities project contains a single class, `SevenDoFArmParameters`. This class defines several physical parameters for the robot arm model, such as mass properties and information about the kinematics of the arm. Spend a few moments going over this class.
-
-The Robot Arm One project contains the "meat" of the example. There are three java files here:
+After the import process complete you should have one new project in your Package Explorer: `robot-arm-one` It contains the "meat" of the example. There are four Java files here:
 
 1. `RobotArmOne.java`, which declares the `RobotArmOne` class. This class represents the physical model of the robot in a format which our feedback control and simulation APIs will consume.
 2. `RobotArmOneController.java`, which declares the feedback controller for the robot arm. In this example we are doing Proportional-Derivative control on each joint separately. We demonstrate this by embedding a few sine wave generators in the controller to make the end effector follow a trajectory.
 3. `RobotArmOneSimulation.java`, which declares the simulation entrypoint. This sets up an SCS instance to simulate the `RobotArmOne` model with the `RobotArmOneController` set up for feedback control.
+4. `SevenDoFArmParameters.java`, which defines several physical parameters for the robot arm model, such as mass properties and information about the kinematics of the arm.
 
-We can run the simulation as is. Similarly to how we ran the Mobile simulation, open the `RobotArmOneSimulation.java` and right-click in the code editor, then go down to Run As > Java Application:
+Spend a few moments going over these classes. We can run the simulation as is. Similarly to how we ran the Mobile simulation, open the `RobotArmOneSimulation` class and right-click in the code editor, then go down to Run As > Java Application:
 
 ![RunAs2](images/Eclipse-RunAs2.png)
 
