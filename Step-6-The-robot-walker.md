@@ -12,5 +12,10 @@ Compared to the previous examples, here's the main new features used in this exa
 2. We use the command `PlaneContactStateCommand` to control which foot is to be used for supporting the robot weight.
 3. `CenterOfMassFeedbackControlCommand` to control the robot center of mass position.
 
+This walking controller is obviously far from being either natural looking, dynamic, nor robust, but it its implementation is very simple and should be a good starting point for making a better one!
+
 Alright, you've reached the end of this tutorial.
+
 Thank you for having come that far!
+
+The IHMC Robotics Team
