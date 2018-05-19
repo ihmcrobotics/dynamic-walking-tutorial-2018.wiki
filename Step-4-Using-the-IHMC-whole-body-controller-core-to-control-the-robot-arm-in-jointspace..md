@@ -21,5 +21,12 @@ Alright so the first thing to note is the `controllerCoreMode` that is defined i
 
 In addition to providing these control frameworks, the IHMC Whole-Body Controller Core also comes with a set of feedback controllers that are available independently from the active control mode. It provides PID controllers for controlling the robot joints directly using `JointspaceFeedbackController`, or the robot end-effector in taskspace using `OrientationFeedbackController`/`PointFeedbackController`/`SpatialFeedbackController`, and finally it also allows for controlling the robot center of mass using `CenterOfMassFeedBackController`.
 
+Finally, the WBCC also creates tons of `YoVariable`s that are available via the Simulation Construction Set GUI. this allows for instance to monitor the tracking of each individual objective and control that every stage inside the controller core is behaving as expected.
 
-In this example, the controller controls the robot joints using a `JointspaceFeedbackCommand` that triggers a set of `JointspaceFeedbackController`s.
+In this example, the robot is controlled by using a `JointspaceFeedbackCommand` that triggers a set of `JointspaceFeedbackController`s.
+
+In SCS, you can monitor for instance the trakcing of the elbow pitch joint. For this, add a new graph and then search for the elbow pitch desired position variable: `q_d_elbowPitch` and drag it to the new graph. Let's do the same with the variable `q_elbowPitch` that represent the current joint position. The same variables are available for monitoring the joint velocity tracking: `qd_d_elbowPitch` and `qd_elbowPitch`.
+
+Feel free to look around both in the code and in the Simulation Construction Set GUI. When you are ready, let's go on with the next step that introduces how to achieve an objective in taskspace.
+
+
