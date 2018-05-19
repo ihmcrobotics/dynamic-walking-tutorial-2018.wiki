@@ -1,4 +1,4 @@
-For our next example, we're going to replicate the same feedback control concepts of to follow jointspace trajectories but we're going to use the IHMC Whole-Body Controller Core to do so. The IHMC Whole-Body Controller Core is a quadratic programming feedback control library for coordinated whole-body motion.
+Let's now finally introduce the IHMC whole-body controller core using this example. To do so, we're going to replicate the same feedback control concepts of to follow jointspace trajectories but this time using the IHMC Whole-Body Controller Core. As we go through this example we will introduce in more details what this controller core is about.
 
 First, we will want to follow the same steps as before to import the `robot-arm-two` project in to our workspace (File > Import; Existing Gradle Project):
 
@@ -8,9 +8,8 @@ Once the import completes, you should have a Robot Arm Two project. If you launc
 
 ![7DoFArmOne](images/SCS-7DoFArmTwo.gif)
 
-You can see, however, that the list of files we're using are slightly different.
+Note that in this example we reuse the `RobotArmOne`. Here is the new set of classes you should in this project:
 
-The physical properties of the robot model are the same, but we have some new functionality:
+1. `RobotArmTwoOptimizationSettings.java` contains all of the relevant parameters for configuring the optimzation solver.
+2. `RobotArmTwoController.java` defines a feedback controller similar to the previous example, but this time using controller core.
 
-1. `RobotArmTwoOptimizationSettings.java` contains all of the relevant parameters for configuring the optimzation solver. As mentioned above, The Whole-Body Controller Core uses quadratic programming to solve the control problem. This class defines the relevant properties that tune the solver for our use case.
-2. `RobotArmTwoController.java` defines a feedback controller similar to the previous example, but as mentioned this time it uses our optimization library instead of direct PD control. You can examine this class to see how the controller stack is initialized and configured for joint-space feedback control.
