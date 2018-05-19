@@ -1,4 +1,4 @@
-Let's now finally introduce the IHMC whole-body controller core using this example. To do so, we're going to replicate the same feedback control concepts of to follow jointspace trajectories but this time using the IHMC Whole-Body Controller Core. As we go through this example we will introduce in more details what this controller core is about.
+Let's now finally introduce the IHMC whole-body Controller Core which we may call the WBCC in the following. To do so, we're going to replicate the same feedback control concepts of to follow jointspace trajectories but this time using the IHMC WBCC. As we go through this example we will introduce in more details what this controller core is about.
 
 First, we will want to follow the same steps as before to import the `robot-arm-two` project in to our workspace (File > Import; Existing Gradle Project):
 
@@ -12,4 +12,10 @@ Note that in this example we reuse the `RobotArmOne`. Here is the new set of cla
 
 1. `RobotArmTwoOptimizationSettings.java` contains all of the relevant parameters for configuring the optimzation solver.
 2. `RobotArmTwoController.java` defines a feedback controller similar to the previous example, but this time using controller core.
+
+Alright so the first thing to note is the `controllerCoreMode` that is defined inside the `RobotArmTwoSimulation` class. It allows to switch between three distinct control framework provided by the WBCC, that are:
+
+1. Inverse Dynamics: A variety of objectives that the robot is to achieve can be requested: a desired acceleration of a joint or an end-effector, a rigid-body which is to be used for supporting the body weight. A QP solver is shaped to reconcile these objectives and to output the 'optimal' joint accelerations and external wrenches which in turn can be consumed by an inverse dynamics calculator that converts these into desired joint effort. This is the framework that we use on the humanoid robots: Atlas and Valkyrie.
+2. Inverse Kinematics: Mostly two kind of objectives can be requested: joint desired velocity, and end-effector desired velocity. In a similar manner as with the Inverse Dynamics, a QP solver is shaped to reconcile these objectives and output desired joint velocities. An integrator is also available, which in turn provides from the desired joint velocities, the desired joint positions. We use this framework in our whole-body inverse kinematics solver and our whole-body trajectory planner.
+3. Virtual Model Control: This control mode is the generalization of the "Jacobian transpose" control approach. With this mode, joint desired torques, desired end-effector virtual forces/torques, and rigid-body which is to be used for supporting the body weight can be formulated as objectives. A QP solver is used to optimize the ground force distribution among the supporting bodies and outputs desired joint effort. We use this control framework in our locomotion controller for quadrupedal robots.
 
