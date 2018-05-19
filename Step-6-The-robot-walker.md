@@ -8,9 +8,10 @@ To make the robot to start walking, search for the variable `walk` in the Simula
 
 Compared to the previous examples, here's the main new features used in this example:
 
-1. The state machine framework using `StateMachine`. This framework allows to write multiple controllers: one for standing, one for transferring the robot weight from one leg to the other, and one for swing the leg. Using transition conditions, the state machine switches automatically from one controller to the next.
-2. We use the command `PlaneContactStateCommand` to control which foot is to be used for supporting the robot weight.
-3. `CenterOfMassFeedbackControlCommand` to control the robot center of mass position.
+1. The state machine framework using `StateMachine`. This framework allows to manage multiple sub-controllers, these are in this example: one for standing, one for transferring the robot weight from one leg to the other, and one for swing the leg. Using transition conditions, the state machine switches automatically from one controller to the next.
+2. The geometry framework based on `ReferenceFrame`. This is simple but powerful geometry tool. It allows to define reference frames, as we saw before one has its origin attached to the center of mass of the robot, and using these it becomes very easy to define for instance a 3D point which coordinates are expressed in a given reference frame using `FramePoint3D`. The frame in which this point is expressed can be easily changed using `FramePoint3D.changeFrame(ReferenceFrame)`.
+3. We use the command `PlaneContactStateCommand` to control which foot is to be used for supporting the robot weight.
+4. `CenterOfMassFeedbackControlCommand` to control the robot center of mass position.
 
 This walking controller is obviously far from being either natural looking, dynamic, nor robust, but it its implementation is very simple and should be a good starting point for making a better one!
 
