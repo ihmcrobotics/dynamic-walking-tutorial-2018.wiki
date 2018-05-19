@@ -1,6 +1,6 @@
-The next example simulation we're going to experiment with introduces how to do basic feedback control in SCS. We're going to demonstrate this using a simple robotic arm model.
+This the second and last example that we will go through before introducing the IHMC whole-body controller core. The goal here now we have discovered SCS, the simulation environment, is to introduce how one can write a robot controller. For this purpose, this example a series of simple joint feedback controllers are implemented to control the joint positions of a 7-DoF (Degrees of Freedom) robot arm.
 
-First, we'll need to import the `robot-arm-one` project in to our Eclipse workspace. This project is in the git repository that we already cloned. So we'll be importing it much in the same way that we imported the `mobile-simulation` project.
+Let's import the `robot-arm-one` project in to our Eclipse workspace. This project is in the git repository that we already cloned. So we'll be importing it much in the same way that we imported the `mobile-simulation` project.
 
 File > Import... In the new window, select "existing Gradle Project":
 
@@ -13,11 +13,11 @@ Then, for the "Project root directory" select the Browse option and find the "ro
 After the import process complete you should have one new project in your Package Explorer: `robot-arm-one` It contains the "meat" of the example. There are four Java files here:
 
 1. `RobotArmOne.java`, which declares the `RobotArmOne` class. This class represents the physical model of the robot arm.
-2. `RobotArmOneController.java`, which declares the feedback controller for the robot arm. In this example we are doing Proportional-Derivative control on each joint separately. We demonstrate this by embedding a few sine wave generators in the controller to make the end effector follow a trajectory.
+2. `RobotArmOneController.java`, which declares the feedback controller for the robot arm.
 3. `RobotArmOneSimulation.java`, which declares the simulation entrypoint. This sets up an SCS instance to simulate the `RobotArmOne` model with the `RobotArmOneController` set up for feedback control.
 4. `SevenDoFArmParameters.java`, which defines several physical parameters for the robot arm model, such as mass properties and information about the kinematics of the arm.
 
-Spend a few moments going over these classes. We can run the simulation as is. Similarly to how we ran the Mobile simulation, open the `RobotArmOneSimulation` class and right-click in the code editor, then go down to Run As > Java Application:
+Similarly to how we ran the Mobile simulation, open the `RobotArmOneSimulation` class and right-click in the code editor, then go down to Run As > Java Application:
 
 ![RunAs2](images/Eclipse-RunAs2.png)
 
@@ -27,6 +27,10 @@ you should see something similar to this:
 
 ![7DoFArm1](images/SCS-7DoFArmOne.gif)
 
-You may now play with some of the parameters. For example lets examine how to change the controller gain for the shoulder yaw joint. Click `New Graph` to create a graph in which we can plot the desired and actual should yaw joint angle. Now, look for the variables `desiredPositionShoulderYaw` and `q_shoulderYaw` and drag them to the new plot. They both should describe a sine wave with the joint angle following the desired value closely. Now, look for the variable `kpShoulderYaw` and reduce it by a factor of `10`. You should see the tracking get worse as you decrease the gain. You can also change the value of `kdShoulderYaw`
+Compared the previous example, we now have a controller class: `RobotArmOneController` which implements the interface `RobotController`, this is where the controller is to be implemented. This controller illustrates how the `RobotConbtroller.doControl()` can be implemented to do Proportional-Derivative control on each joint separately. These PD controllers are used to get the shoulder yaw joint and the elbow pitch joint to follow two sine wave trajectories.
+
+Feel free to play with some of the parameters. For example, the controller gain for the shoulder yaw joint can be modified on the fly. Click `New Graph` to create a graph in which we can plot the desired and actual should yaw joint angle. Now, look for the variables `desiredPositionShoulderYaw` and `q_shoulderYaw` and drag them to the new plot. They both should describe a sine wave with the joint angle following the desired value closely. Now, look for the variable `kpShoulderYaw` and reduce it by a factor of `10`. You should see the tracking get worse as you decrease the gain. You can also change the value of `kdShoulderYaw`
 
 ![PDTracking](images/SCS-7DoFArmOne_Tracking.png)
+
+Once you're ready, let's move onto the next step that's introduces the IHMC whole-body controller core.
