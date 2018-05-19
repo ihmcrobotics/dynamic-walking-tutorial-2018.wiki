@@ -1,3 +1,16 @@
 This is the final example for this tutorial. The example is implemented in the project `robot-walker-four` which you should now be able to figure out how to import it ;)
 
+Once the project imported, run the `RobotWalkerFourSimulation` class to obtain the following simulation:
+
 ![RobotWalkerGif](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/SCS-RobotWalkerFour.gif)
+
+To make the robot to start walking, search for the variable `walk` in the Simulation Construction Set GUI and set it to 1.
+
+Compared to the previous examples, here's the main new features used in this example:
+
+1. The state machine framework using `StateMachine`. This framework allows to write multiple controllers: one for standing, one for transferring the robot weight from one leg to the other, and one for swing the leg. Using transition conditions, the state machine switches automatically from one controller to the next.
+2. We use the command `PlaneContactStateCommand` to control which foot is to be used for supporting the robot weight.
+3. `CenterOfMassFeedbackControlCommand` to control the robot center of mass position.
+
+Alright, you've reached the end of this tutorial.
+Thank you for having come that far!
