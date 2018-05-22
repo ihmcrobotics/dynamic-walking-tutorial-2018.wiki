@@ -33,4 +33,4 @@ Feel free to play with some of the parameters. For example, the controller gain 
 
 ![PDTracking](images/SCS-7DoFArmOne_Tracking.png)
 
-Once you're ready, let's move onto the next step that's introduces the IHMC whole-body controller core.
+Once you're ready, let's move onto the next step that's introduces the IHMC whole-body controller core [here](https://github.com/ihmcrobotics/dynamic-walking-tutorial-2018/wiki/Step-4-Using-the-IHMC-whole-body-controller-core-to-control-the-robot-arm-in-jointspace).
