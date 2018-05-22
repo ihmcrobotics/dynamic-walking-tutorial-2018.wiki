@@ -19,4 +19,4 @@ In addition to now formulating an objective for the end-effector instead of the 
 Finally, this example also highlights a feature of SCS: the `YoGraphic`. These `YoGraphic`s can be used to dynamically display and updates 3D graphics in the simulation 3D view which can be extremely useful to provide more intuitive feedback when debugging a complicated controller. It is used here to display the trajectory that the robot is tracking and the control frame that represent the coordinate system attached to the end-effector that is being controlled by the WBCC.
 
 
-When you're ready, let's keep going with the next and final example.
+When you're ready, let's keep going with the next and final example [here](https://github.com/ihmcrobotics/dynamic-walking-tutorial-2018/wiki/Step-6-The-robot-walker).
