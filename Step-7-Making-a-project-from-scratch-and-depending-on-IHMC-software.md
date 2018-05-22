@@ -8,4 +8,9 @@ So now that we have went through a few examples that show some of the tools that
    - simulation-construction-set: Library containing the simulation software.
    - simulation-construction-set-tools and ihmc-simulation-toolkit: These libraries provide extra tools for simulation. They experimental and likely to evolve in the near future.
    - ihmc-robotics-toolkit: These library contains a large variety of tools such as filters, rigid-body dynamics algorithms, linear algebra tools, etc.
-   - common-walking-control-modules: This is where the IHMC whole-body controller core the IHMC walking controller live.
+   - ihmc-common-walking-control-modules: This is where the IHMC whole-body controller core the IHMC walking controller live.
+
+
+We have reached the end of this tutorial. Thanks for having followed it,
+
+The IHMC Robotics team
