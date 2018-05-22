@@ -89,3 +89,6 @@ In the following steps, for the "Project root directory" select the Browse optio
 Click OK and then Finish. We use Gradle to manage our dependencies, meaning that it'll find and download the Jars (compiled Java libraries) required for the project and then set it up. This might take several minutes. At the bottom right corner of the IDE, you can see that in the background Gradle is setting up the project. Once the progression bar is gone, your "Package Explorer" view should now look like this:
 
 ![PackageExplorerSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-PackageExplorer1.png)
+
+
+Go to next step of this tutorial [here](https://github.com/ihmcrobotics/dynamic-walking-tutorial-2018/wiki/Step-2-The-Mobile-example-simulation).
