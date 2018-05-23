@@ -15,4 +15,6 @@ Compared to the previous examples, here's the main new features used in this exa
 
 This walking controller is obviously far from being either natural looking, dynamic, nor robust, but it its implementation is very simple and should be a good starting point for making a better one!
 
-Checkout the last step of to tutorial to learn how to create your project and enable the dependency onto IHMC software: [here](https://github.com/ihmcrobotics/dynamic-walking-tutorial-2018/wiki/Step-7-Making-a-project-from-scratch-and-depending-on-IHMC-software).
+You have reached the end of this tutorial, thank you for having reached that far!!
+
+The IHMC Robotics Team
