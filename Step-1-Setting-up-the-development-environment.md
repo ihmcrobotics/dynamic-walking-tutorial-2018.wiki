@@ -91,4 +91,4 @@ Click OK and then Finish. We use Gradle to manage our dependencies, meaning that
 ![PackageExplorerSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-PackageExplorer1.png)
 
 
-Go to next step of this tutorial [here](https://github.com/ihmcrobotics/dynamic-walking-tutorial-2018/wiki/Step-2-The-Mobile-example-simulation).
+Go to next step of this tutorial [Step 2](https://github.com/ihmcrobotics/dynamic-walking-tutorial-2018/wiki/Step-2-The-Mobile-example-simulation).
