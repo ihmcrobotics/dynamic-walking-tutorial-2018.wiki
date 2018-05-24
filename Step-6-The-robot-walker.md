@@ -17,4 +17,6 @@ This walking controller is obviously far from being either natural looking, dyna
 
 You have reached the end of this tutorial, thank you for having reached that far!!
 
+If you liked  the IHMC Whole Body Controller Core we recommend looking at the [Next Steps](https://github.com/ihmcrobotics/dynamic-walking-tutorial-2018/wiki/What's-next%3F-Making-a-project-from-scratch-and-depending-on-IHMC-software).
+
 The IHMC Robotics Team
