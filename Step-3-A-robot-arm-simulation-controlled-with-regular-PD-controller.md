@@ -1,4 +1,4 @@
-This the second and last example that we will go through before introducing the IHMC whole-body controller core. The goal here now we have discovered SCS, the simulation environment, is to introduce how one can write a robot controller. For this purpose, this example a series of simple joint feedback controllers are implemented to control the joint positions of a 7-DoF (Degrees of Freedom) robot arm.
+This is the second and last example we will go through before introducing the IHMC whole-body controller core. The goal here, now that we have discovered the simulation environment SCS, is to introduce the basic concepts behind writing a robot controller. We will implement and manipulate a series of simple joint feedback controllers to control the joint positions of a 7-DoF (Degrees of Freedom) robot arm.
 
 Let's import the `robot-arm-one` project in to our Eclipse workspace. This project is in the git repository that we already cloned. So we'll be importing it much in the same way that we imported the `mobile-simulation` project.
 
