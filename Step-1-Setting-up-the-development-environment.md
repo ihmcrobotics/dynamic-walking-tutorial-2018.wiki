@@ -3,7 +3,7 @@ This setup was tested with
 * Ubuntu 16.04
 * Windows 10
 
-There are some additional instruction or shortcut sections for Ubuntu users on this page that are not needed for Windows users.
+*Note: There are some additional instruction and shortcuts for Ubuntu users on this page that are unnecessary for Windows users.
 
 ## Install Java
 If Java is already installed on your machine make sure it is at least Java 8. If you need to install Java, download it here: [Java 8 Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). (**Ubuntu users** please check the Ubuntu specific instructions for a package source alternative)
@@ -25,7 +25,7 @@ sudo mv ~/Downloads/jdk-8u171-linux-x64.tar.gz .
 sudo tar zxf jdk-8u171-linux-x64.tar.gz
 ```
 
-This will install Java to your system. To be able to use it you need to execute the following commands:
+This will install Java to your system. To use it, you must execute the following commands:
 
 ```
 sudo update-alternatives --install "/usr/bin/java" "java" "/usr/java/jdk1.8.0_171/bin/java" 1
@@ -38,7 +38,7 @@ sudo update-alternatives --set javaws /usr/java/jdk1.8.0_171/bin/javaws
 You can test if the setup was successful by running `javac -version` and `java -version` and making sure the commands exist and display the correct version of Java.
 
 ## Install Eclipse
-Everything will be done using Eclipse for both the IDE and the Git UI.
+Everything in this project will require Eclipse, including the IDE and the Git UI.
 Download Eclipse here: [Eclipse Download](https://eclipse.org/downloads/). When the eclipse installer window pops up, make sure to pick "Eclipse IDE for Java Developers".
 
 When launching Eclipse you will need to select a location for your workspace. Close the "Welcome" tab. Feel free to close the "Task List" and the "Outline" views to clear some space.
@@ -60,7 +60,7 @@ In the top right corner, click on the "Open Perspective" button:
 
 ![OpenPerspectiveSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-OpenPerspective.png)
 
-Select Git. The layout changes and includes new view such as "Git Repositories". Let's clone this repository. First, get the clone link and copy it: https://github.com/ihmcrobotics/dynamic-walking-2018.git
+Select Git. The layout will change to include several new views, one of which is "Git Repositories". Let's clone this repository. First, get the clone link and copy it: https://github.com/ihmcrobotics/dynamic-walking-2018.git
 In Eclipse, select "Clone a Git repository", a pop-up window should show up with the address to the repo already populated. Note, that you can leave the `Authentication` block blank since the repository is public.
 
 ![ClonePopupSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ClonePopup1.png)
@@ -74,13 +74,13 @@ Your Git Repositories view should look like this:
 ![GitRepositoriesViewSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-GitRepositoriesView1.png)
 
 ## Specify Gradle version
-This is necessary step for ensuring smooth progression in the following steps. Open the preferences dialog using the menus: Window > Preferences, then go to Gradle section and select the version 4.10.3 as shown below:
+This specification is neccessary for a smooth progression throughout this tutorial. Open the preferences dialog using the menus: Window > Preferences, then go to Gradle section and select the version 4.10.3 as shown below:
 ![SetGradleVersionSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-SetGradleVersion.png)
 
 ## Import the mobile simulation project
 Now it's time to go back to the Java perspective, in the top right corner click on the button: ![JavaPerspectiveButtonSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-JavaPerspectiveButton.png).
 
-Now let's import the first simulation to get to know the Simulation Construction Set.
+Now let's import the first simulation so we can get to know the Simulation Construction Set (SCS).
 Let's do: File > Import...
 In the new window, select "existing Gradle Project":
 
@@ -90,7 +90,7 @@ In the following steps, for the "Project root directory" select the Browse optio
 
 ![ImportPopupSnapshot2](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ImportPopup2.png)
 
-Click OK and then Finish. We use Gradle to manage our dependencies, meaning that it'll find and download the Jars (compiled Java libraries) required for the project and then set it up. This might take several minutes. At the bottom right corner of the IDE, you can see that in the background Gradle is setting up the project. Once the progression bar is gone, your "Package Explorer" view should now look like this:
+Click OK and then Finish. We use Gradle to manage our dependencies, meaning that it'll find and download the Jars (compiled Java libraries) required for the project and then set it up. This might take several minutes. At the bottom right corner of the IDE, you can see that Gradle is setting up the project in the background. Once the progression bar is gone, your "Package Explorer" view should look like this:
 
 ![PackageExplorerSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-PackageExplorer1.png)
 
