@@ -3,7 +3,7 @@ This setup was tested with
 * Ubuntu 16.04
 * Windows 10
 
-*Note: There are some additional instruction and shortcuts for Ubuntu users on this page that are unnecessary for Windows users.
+There are some additional instructions and shortcuts for Ubuntu users on this page that are unnecessary for Windows users.
 
 ## Install Java
 If Java is already installed on your machine make sure it is at least Java 8. If you need to install Java, download it here: [Java 8 Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). (**Ubuntu users** please check the Ubuntu specific instructions for a package source alternative)
