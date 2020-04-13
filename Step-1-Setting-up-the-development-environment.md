@@ -90,6 +90,6 @@ Click OK and then Finish. We use Gradle to manage our dependencies, meaning that
 
 ![PackageExplorerSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-PackageExplorer1.png)
 
-If after the import you receive a build file error in build.gradle, check that you are using gradle version 5.6.4 in Window > Preferences > Gradle. Then right-click on the mobile-simulation folder and restart the project. 
+If after the import you receive a build file error in build.gradle, check that you are using gradle version 4.10.3 in Window > Preferences > Gradle. Then right-click on the mobile-simulation folder and restart the project. 
 
 Go to next step of this tutorial [Step 2](https://github.com/ihmcrobotics/dynamic-walking-tutorial-2018/wiki/Step-2-The-Mobile-example-simulation).
