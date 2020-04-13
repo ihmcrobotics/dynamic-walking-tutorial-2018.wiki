@@ -73,6 +73,10 @@ Your Git Repositories view should look like this:
 
 ![GitRepositoriesViewSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-GitRepositoriesView1.png)
 
+## Specify Gradle version
+This is necessary step for ensuring smooth progression in the following steps. Open the preferences dialog using the menus: Window > Preferences, then go to Gradle section and select the version 4.10.3 as shown below:
+![SetGradleVersionSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-SetGradleVersion.png)
+
 ## Import the mobile simulation project
 Now it's time to go back to the Java perspective, in the top right corner click on the button: ![JavaPerspectiveButtonSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-JavaPerspectiveButton.png).
 
@@ -89,7 +93,5 @@ In the following steps, for the "Project root directory" select the Browse optio
 Click OK and then Finish. We use Gradle to manage our dependencies, meaning that it'll find and download the Jars (compiled Java libraries) required for the project and then set it up. This might take several minutes. At the bottom right corner of the IDE, you can see that in the background Gradle is setting up the project. Once the progression bar is gone, your "Package Explorer" view should now look like this:
 
 ![PackageExplorerSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-PackageExplorer1.png)
-
-If after the import you receive a build file error in build.gradle, check that you are using gradle version 4.10.3 in Window > Preferences > Gradle. Then right-click on the mobile-simulation folder and restart the project. 
 
 Go to next step of this tutorial [Step 2](https://github.com/ihmcrobotics/dynamic-walking-tutorial-2018/wiki/Step-2-The-Mobile-example-simulation).
