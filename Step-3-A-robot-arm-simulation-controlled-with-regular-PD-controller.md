@@ -21,7 +21,7 @@ Similarly to how we ran the Mobile simulation, open the `RobotArmOneSimulation` 
 
 ![RunAs2](images/Eclipse-RunAs2.png)
 
-SCS should launch and after a moment and present you with the simulation GUI. If you press the Simulate button  
+SCS should launch after a moment and present you with the simulation GUI. If you press the Simulate button  
 ![SimulateButton](images/SCS-SimulateButton.png),  
 you should see something similar to this:
 
