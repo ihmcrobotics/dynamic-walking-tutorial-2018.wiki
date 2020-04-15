@@ -8,7 +8,7 @@ Once the import completes, you should see a Robot Arm Two project in the package
 
 ![7DoFArmOne](images/SCS-7DoFArmTwo.gif)
 
-Note that in this example we reuse the `RobotArmOne`. Here is the new set of classes you should in this project:
+Note that in this example we reuse the `RobotArmOne`. Here is the new set of classes you should see in this project:
 
 1. `RobotArmTwoOptimizationSettings.java` contains all of the relevant parameters for configuring the optimization solver.
 2. `RobotArmTwoController.java` defines a feedback controller similar to the previous example, but this time using the controller core.
