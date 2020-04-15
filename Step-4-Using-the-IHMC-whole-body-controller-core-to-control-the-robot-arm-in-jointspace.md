@@ -1,4 +1,4 @@
-Now that we are familiar with the SCS, we can introduce the IHMC whole-body Controller Core (WBCC), and replicate the same feedback control concepts using the IHMC WBCC. The following example will detail the components and advantages to this controller.
+Now that we are familiar with the SCS, we can introduce the IHMC whole-body Controller Core (WBCC), and replicate the same feedback control concepts using the IHMC WBCC. 
 
 First, follow the same project import steps from before to import the `robot-arm-two` project into our workspace (File > Import; Existing Gradle Project):
 
