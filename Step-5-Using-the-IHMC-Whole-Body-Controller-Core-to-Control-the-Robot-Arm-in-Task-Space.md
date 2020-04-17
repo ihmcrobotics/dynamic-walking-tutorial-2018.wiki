@@ -14,9 +14,10 @@ The major difference is the usage of the `SpatialFeedbackControlCommand` which w
 
 Once again, the control mode for the WBCC is defined in `RobotArmThreeSimulation` and can be changed to test the different modes.
 
-In addition to now formulating an objective for the end-effector instead of the joints, note that we use the additional command: `PrivilegedConfigurationCommand`. This command triggers an extra feature of the WBCC that can exploits the redundancy of a robot to 'attract' the joints towards the middle of their range of motion for instance. In more details, using the `PrivilegedConfigurationCommand` you can provide the WBCC with a preferred robot joint configuration that is then added as a secondary objective which is optimized for without disturbing the main objectives, i.e. the end-effector taskspace objective in his example.
+In addition to now formulating an objective for the end-effector instead of the joints, note that we use the additional command: `PrivilegedConfigurationCommand`. This command triggers an extra feature of the WBCC that can exploit the redundancy of a robot. It could, for example, 'attract' the joints towards the middle of the robot's range of motion range while the end-effector objective is still held as the highest priority. In other words, by using the `PrivilegedConfigurationCommand` you can provide the WBCC with a preferred robot joint configuration that is then added as a secondary objective which is optimized for without disturbing the main objectives.
 
-Finally, this example also highlights a feature of SCS: the `YoGraphic`. These `YoGraphic`s can be used to dynamically display and updates 3D graphics in the simulation 3D view which can be extremely useful to provide more intuitive feedback when debugging a complicated controller. It is used here to display the trajectory that the robot is tracking and the control frame that represent the coordinate system attached to the end-effector that is being controlled by the WBCC.
+
+This example also highlights a feature of SCS: the `YoGraphic`. These `YoGraphic`s can be used to dynamically display and update 3D graphics in the simulation's 3D view, which can be extremely useful in providing intuitive feedback while debugging a complicated controller. It is used here to display the trajectory that the robot is tracking and the coordinate system oriented to the end-effector.
 
 
 When you're ready, let's keep going with the next and final example [Step 6](https://github.com/ihmcrobotics/dynamic-walking-tutorial-2018/wiki/Step-6-The-robot-walker).
