@@ -19,4 +19,6 @@ When the simulation is done (the simulation time is set to `30s`), you can scrub
 
 In the left region, under the search tab, variables can be searched for by name and added to a graph. For instance, try searching for one of the joint positions by typing `q_gimbal_` and then drag and drop one of the variables into any one of the graphs. SCS has a variety of useful features dedicated to efficiently debugging controllers. Easy variable plotting is one of them.
 
+Note: The code in each project of this tutorial has been notated for user clarification, and to fully understand how the controllers work, it would be good practice to read through the provided class files before or after running the simulations. 
+
 When you're ready, move on to the next step of this tutorial [Step 3](https://github.com/ihmcrobotics/dynamic-walking-tutorial-2018/wiki/Step-3-A-robot-arm-simulation-controlled-with-regular-PD-controller).
