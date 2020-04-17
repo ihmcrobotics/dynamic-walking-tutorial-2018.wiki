@@ -3,10 +3,10 @@ This setup was tested with
 * Ubuntu 16.04
 * Windows 10
 
-There are some additional instructions and shortcuts for Ubuntu users on this page that are unnecessary for Windows users.
+Note: There are some additional instructions and shortcuts for Ubuntu users on this page that are unnecessary for Windows users.
 
 ## Install Java
-If Java is already installed on your machine make sure it is at least Java 8. If you need to install Java, download it here: [Java 8 Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). (**Ubuntu users** please check the Ubuntu specific instructions for a package source alternative)
+If Java is already installed on your machine, ensure that it is at least Java 8. If you need to install Java, download it here: [Java 8 Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). (**Ubuntu users** please check the Ubuntu specific instructions for a package source alternative)
 
 ### Ubuntu 16.04
 You may decide to **skip everything else in the "Install Java" section** and run the command
@@ -38,10 +38,10 @@ sudo update-alternatives --set javaws /usr/java/jdk1.8.0_171/bin/javaws
 You can test if the setup was successful by running `javac -version` and `java -version` and making sure the commands exist and display the correct version of Java.
 
 ## Install Eclipse
-Everything in this project will require Eclipse, including the IDE and the Git UI.
+Everything in this project will require Eclipse, a free IDE that supports GUI integration.
 Download Eclipse here: [Eclipse Download](https://eclipse.org/downloads/). When the eclipse installer window pops up, make sure to pick "Eclipse IDE for Java Developers".
 
-When launching Eclipse you will need to select a location for your workspace. Close the "Welcome" tab. Feel free to close the "Task List" and the "Outline" views to clear some space.
+When launching Eclipse you must select a location for your new workspace before continuing. This folder will contain all projects and imports saved in the workspace. Once that's done, close the "Welcome" tab. Feel free to close the "Task List" and the "Outline" views as well to clear some space on your monitor.
 
 ### Ubuntu 16.04
 To run the installer after the download execute the following commands:
@@ -60,7 +60,7 @@ In the top right corner, click on the "Open Perspective" button:
 
 ![OpenPerspectiveSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-OpenPerspective.png)
 
-Select Git. The layout will change to include several new views, one of which is "Git Repositories". Let's clone this repository. First, get the clone link and copy it: https://github.com/ihmcrobotics/dynamic-walking-2018.git
+Select Git. The layout will change to include several new views, one of which is "Git Repositories". We need to clone this repository to access our tutorial materials; get the clone link and copy it: https://github.com/ihmcrobotics/dynamic-walking-2018.git
 In Eclipse, select "Clone a Git repository", a pop-up window should show up with the address to the repo already populated. Note, that you can leave the `Authentication` block blank since the repository is public.
 
 ![ClonePopupSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ClonePopup1.png)
@@ -74,24 +74,24 @@ Your Git Repositories view should look like this:
 ![GitRepositoriesViewSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-GitRepositoriesView1.png)
 
 ## Specify Gradle version
-This specification is neccessary for a smooth progression throughout this tutorial. Open the preferences dialog using the menus: Window > Preferences, then go to Gradle section and select the version 4.10.3 as shown below:
+This specification is neccessary for smooth progression through this tutorial. Open the preferences dialog using the menus: Window > Preferences, then go to Gradle section and select the version 4.10.3 as shown below:
 ![SetGradleVersionSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-SetGradleVersion.png)
 
 ## Import the mobile simulation project
-Now it's time to go back to the Java perspective, in the top right corner click on the button: ![JavaPerspectiveButtonSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-JavaPerspectiveButton.png).
+Now it's time to go back to the Java perspective. In the top right corner click on the button: ![JavaPerspectiveButtonSnapshot](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-JavaPerspectiveButton.png).
 
-Now let's import the first simulation so we can get to know the Simulation Construction Set (SCS).
-Let's do: File > Import...
+Start by importing the first simulation so we can get to know the Simulation Construction Set (SCS), our interactive GUI.
+Go to: File > Import...
 In the new window, select "existing Gradle Project":
 
 ![ImportPopupSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ImportPopup1.png)
 
-In the following steps, for the "Project root directory" select the Browse option and find the "mobile-simulation" folder inside dynamic-walking-2018:
+When prompted for the "Project root directory" select the Browse option. Inside your eclipse workspace folder, find and open "dynamic-walking-tutorial-2018", inside of which is the file "mobile-simulation":
 
 ![ImportPopupSnapshot2](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ImportPopup2.png)
 
-Click OK and then Finish. We use Gradle to manage our dependencies, meaning that it'll find and download the Jars (compiled Java libraries) required for the project and then set it up. This might take several minutes. At the bottom right corner of the IDE, you can see that Gradle is setting up the project in the background. Once the progression bar is gone, your "Package Explorer" view should look like this:
+Click OK and then Finish. We use Gradle to manage our dependencies, meaning that it'll find and download the Jars (compiled Java libraries) required for the project and automatically set them up. This might take several minutes. At the bottom right corner of the IDE, you can see that Gradle is setting up the project in the background. Once the progression bar is gone, your "Package Explorer" view should look like this:
 
 ![PackageExplorerSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-PackageExplorer1.png)
 
-Go to next step of this tutorial [Step 2](https://github.com/ihmcrobotics/dynamic-walking-tutorial-2018/wiki/Step-2-The-Mobile-example-simulation).
+Proceed to the next step of this tutorial [Step 2](https://github.com/ihmcrobotics/dynamic-walking-tutorial-2018/wiki/Step-2-The-Mobile-example-simulation).
