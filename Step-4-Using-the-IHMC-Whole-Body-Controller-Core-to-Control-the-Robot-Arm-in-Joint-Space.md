@@ -26,6 +26,6 @@ In the simulation we just observed, the robot is controlled by using a `Jointspa
 
 As part of a user-friendly feedback process, the WBCC creates tons of `YoVariable`s that are available via the Simulation Construction Set GUI. This allows to do things like monitor the tracking of individual objectives and ensure that every stage inside the controller core is behaving as expected. As an example, let's observe the tracking of the elbow pitch joint. For this, add a new graph. Search for the elbow pitch desired position variable: `q_d_elbowPitch` and drag it to the new graph, then do the same with the variable `q_elbowPitch` which represents the current joint position. The same variables are available for monitoring the joint velocity tracking: `qd_d_elbowPitch` and `qd_elbowPitch`.
 
-Feel free to study the code and play with the Simulation Construction Set GUI. When you are ready, let's go on with the next step that introduces how to achieve an objective in taskspace [Step 5](https://github.com/ihmcrobotics/dynamic-walking-tutorial-2018/wiki/Step-5-Using-the-IHMC-whole-body-controller-core-to-control-the-robot-arm-in-taskspace).
+Feel free to study the code and play with the Simulation Construction Set GUI. When you are ready, let's go on with the next step that introduces how to achieve an objective in taskspace [Step 5](https://github.com/ihmcrobotics/dynamic-walking-tutorial-2018/wiki/Step-5-Using-the-IHMC-Whole-Body-Controller-Core-to-Control-the-Robot-Arm-in-Task-Space).
 
 
