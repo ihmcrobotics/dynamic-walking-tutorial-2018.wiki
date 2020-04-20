@@ -21,4 +21,4 @@ In the left region, under the search tab, variables can be searched for by name 
 
 Note: The code in each project of this tutorial has been notated for user clarification, and to fully understand how the controllers work, it would be good practice to read through the provided class files before or after running the simulations. 
 
-When you're ready, move on to the next step of this tutorial [Step 3](https://github.com/ihmcrobotics/dynamic-walking-tutorial-2018/wiki/Step-3-A-robot-arm-simulation-controlled-with-regular-PD-controller).
+When you're ready, move on to the next step of this tutorial [Step 3](https://github.com/ihmcrobotics/dynamic-walking-tutorial-2018/wiki/Step-3-Robot-Arm-Simulation-with-Regular-PD-Controller).
