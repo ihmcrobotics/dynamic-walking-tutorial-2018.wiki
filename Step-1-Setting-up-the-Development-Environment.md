@@ -1,6 +1,6 @@
 ## Operating Systems
 This setup was tested with
-* Ubuntu 16.04
+* Ubuntu 16.04/18.04
 * Windows 10
 
 Note: There are some additional instructions and shortcuts for Ubuntu users on this page that are unnecessary for Windows users.
@@ -8,16 +8,31 @@ Note: There are some additional instructions and shortcuts for Ubuntu users on t
 ## Install Java
 If Java is already installed on your machine, ensure that it is at least Java 8. If you need to install Java, download it here: [Java 8 Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). (**Ubuntu users** please check the Ubuntu specific instructions for a package source alternative)
 
-### Ubuntu 16.04
-You may decide to **skip everything else in the "Install Java" section** and run the command
+### Ubuntu 16.04/18.04
 
-`sudo apt-get install openjdk-8-jdk openjfx`
+#### OpenJDK
+You may decide to **skip everything else in the "Install Java" section** and install OpenJDK.
+For 16.04, simply run the following in a terminal:
 
-from your terminal to install OpenJDK and JavaFX on your system which will be fine for running everything in this tutorial. This option will require you to trust some additional certificates during the installation of Eclipse later. If you would rather install the Oracle JDK from the website above do not execute the `apt-get` shortcut-command and follow these steps:
+```sh
+sudo apt-get install openjdk-8-jdk openjfx
+```
+
+For 18.04, we version 11 is supported:
+
+```sh
+sudo apt-get install openjdk-11-jdk openjfx
+```
+
+This will install OpenJDK and JavaFX on your system which will be fine for running everything in this tutorial. This option will require you to trust some additional certificates during the installation of Eclipse later.
+
+#### Oracle JDK
+
+If you would rather install the Oracle JDK from the website above do not execute the `apt-get` shortcut-command and follow these steps:
 
 After downloading the `tar.gz` file from the website go to a terminal and execute the following commands (the commands are valid if you downloaded version `jdk-8u171-linux-x64.tar.gz` otherwise adjust the commands to reflect the correct version of Java):
 
-```
+```sh
 cd /usr/
 sudo mkdir java
 cd java/
@@ -37,13 +52,37 @@ sudo update-alternatives --set javaws /usr/java/jdk1.8.0_171/bin/javaws
 ```
 You can test if the setup was successful by running `javac -version` and `java -version` and making sure the commands exist and display the correct version of Java.
 
+#### JavaFX
+
+Depending on the version of Java installed, you might need to force a specific version of JavaFX.
+
+- Ubuntu 16.04
+
+    Nothing to do here
+
+- Ubuntu 18.04
+
+    Install version 8 by running 
+    ```sh
+    apt install libopenjfx-java=8u161-b12-1ubuntu2 libopenjfx-java-doc=8u161-b12-1ubuntu2 libopenjfx-jni=8u161-b12-1ubuntu2 openjfx=8u161-b12-1ubuntu2 openjfx-source=8u161-b12-1ubuntu2
+    ```
+
+    Note that the JavaFX update version (8u161) does not need to perfectly match the JDK version.
+
+    You may need to purge your existing OpenJFX installation:
+
+    ```sh
+    apt purge openjfx*
+    apt purge libopenjfx*
+    ```
+
 ## Install Eclipse
 Everything in this project will require Eclipse, a free IDE that supports GUI integration.
 Download Eclipse here: [Eclipse Download](https://eclipse.org/downloads/). When the eclipse installer window pops up, make sure to pick "Eclipse IDE for Java Developers".
 
 When launching Eclipse you must select a location for your new workspace before continuing. This folder will contain all projects and imports saved in the workspace. Once that's done, close the "Welcome" tab. Feel free to close the "Task List" and the "Outline" views as well to clear some space on your monitor.
 
-### Ubuntu 16.04
+### Ubuntu 16.04/18.04
 To run the installer after the download execute the following commands:
 
 ```
@@ -65,7 +104,7 @@ In Eclipse, select "Clone a Git repository", a pop-up window should show up with
 
 ![ClonePopupSnapshot1](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ClonePopup1.png)
 
-In the third steps of this process, make sure the repo is cloned at the desired location. The repo can be cloned inside the eclipse workspace directory. This is the directory you selected when starting up eclipse (e.g. `/home/georg/eclipse-workspace` on Ubuntu or `C:\Users\georg\eclipse-workspace` on Windows).
+In the third step of this process, make sure the repo is cloned at the desired location. The repo can be cloned inside the eclipse workspace directory. This is the directory you selected when starting up eclipse (e.g. `/home/georg/eclipse-workspace` on Ubuntu or `C:\Users\georg\eclipse-workspace` on Windows).
 
 ![ClonePopupSnapshot2](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/Eclipse-ClonePopup2.png)
 

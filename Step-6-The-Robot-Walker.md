@@ -1,6 +1,6 @@
 In this final example we will be looking at a bipedal robot simulation as it moves through a quasi-static gait. We will need access to the project file `robot-walker-four` which, at this point, we are confident you can figure out how to import ;)
 
-Once the project imported, run the `RobotWalkerFourSimulation` class to obtain the following simulation:
+Once the project is imported, run the `RobotWalkerFourSimulation` class to obtain the following simulation:
 
 ![RobotWalkerGif](https://github.com/ihmcrobotics/dynamic-walking-2018/wiki/images/SCS-RobotWalkerFour.gif)
 
@@ -13,7 +13,7 @@ Below is a basic list of how our whole body controller has been changed to suppo
 3. We use the command `PlaneContactStateCommand` to control which foot is going to supporting the robot weight at a given time.
 4. And as indicated by the name, `CenterOfMassFeedbackControlCommand` controls the robot's center of mass position.
 
-This walking controller is obviously far from being natural looking, dynamic, nor robust, but its implementation is very simple and a great starting point for those interested in creating more complex controllers! 
+This walking controller is obviously far from being natural looking, dynamic, or robust, but its implementation is very simple and a great starting point for those interested in creating more complex controllers! 
 
 Thanks for reading through this tutorial and exploring some of our work. The IHMC is always working on innovative projects in the robotics field, and if you enjoyed exploring this set of controllers, dig through our archive of open source software available here on github. 
 
