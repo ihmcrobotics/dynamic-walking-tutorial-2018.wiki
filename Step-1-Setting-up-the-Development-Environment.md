@@ -18,7 +18,7 @@ For 16.04, simply run the following in a terminal:
 sudo apt-get install openjdk-8-jdk openjfx
 ```
 
-For 18.04, we version 11 is supported:
+For 18.04, we use the provided version 11:
 
 ```sh
 sudo apt-get install openjdk-11-jdk openjfx
